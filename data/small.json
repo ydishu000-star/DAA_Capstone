@@ -1,0 +1,158 @@
+{
+ "depot": "DEPOT",
+ "capacity": 25,
+ "nodes": [
+  "DEPOT",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "edges": [
+  [
+   "DEPOT",
+   "A",
+   4
+  ],
+  [
+   "DEPOT",
+   "B",
+   2
+  ],
+  [
+   "A",
+   "B",
+   1
+  ],
+  [
+   "A",
+   "C",
+   5
+  ],
+  [
+   "B",
+   "D",
+   8
+  ],
+  [
+   "C",
+   "D",
+   2
+  ],
+  [
+   "C",
+   "E",
+   6
+  ],
+  [
+   "D",
+   "E",
+   3
+  ],
+  [
+   "D",
+   "F",
+   6
+  ],
+  [
+   "E",
+   "G",
+   4
+  ],
+  [
+   "F",
+   "G",
+   2
+  ],
+  [
+   "B",
+   "F",
+   12
+  ]
+ ],
+ "parcels": [
+  {
+   "pid": "P01",
+   "destination": "A",
+   "weight": 5,
+   "value": 120,
+   "priority": 2,
+   "deadline": 60
+  },
+  {
+   "pid": "P02",
+   "destination": "C",
+   "weight": 8,
+   "value": 200,
+   "priority": 1,
+   "deadline": 45
+  },
+  {
+   "pid": "P03",
+   "destination": "E",
+   "weight": 3,
+   "value": 90,
+   "priority": 3,
+   "deadline": 180
+  },
+  {
+   "pid": "P04",
+   "destination": "G",
+   "weight": 7,
+   "value": 160,
+   "priority": 2,
+   "deadline": 120
+  },
+  {
+   "pid": "P05",
+   "destination": "D",
+   "weight": 4,
+   "value": 150,
+   "priority": 1,
+   "deadline": 60
+  },
+  {
+   "pid": "P06",
+   "destination": "F",
+   "weight": 6,
+   "value": 100,
+   "priority": 3,
+   "deadline": 240
+  },
+  {
+   "pid": "P07",
+   "destination": "B",
+   "weight": 2,
+   "value": 60,
+   "priority": 2,
+   "deadline": 30
+  },
+  {
+   "pid": "P08",
+   "destination": "E",
+   "weight": 9,
+   "value": 210,
+   "priority": 2,
+   "deadline": 150
+  },
+  {
+   "pid": "P09",
+   "destination": "A",
+   "weight": 1,
+   "value": 40,
+   "priority": 3,
+   "deadline": 90
+  },
+  {
+   "pid": "P10",
+   "destination": "G",
+   "weight": 5,
+   "value": 130,
+   "priority": 1,
+   "deadline": 90
+  }
+ ]
+}

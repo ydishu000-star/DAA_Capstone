@@ -1,0 +1,15 @@
+test_dijkstra_matches_floyd_warshall (tests.test_courier.GraphTests.test_dijkstra_matches_floyd_warshall) ... ok
+test_routes_are_valid_and_not_below_optimum (tests.test_courier.GraphTests.test_routes_are_valid_and_not_below_optimum) ... ok
+test_matches_brute_force (tests.test_courier.KnapsackTests.test_matches_brute_force) ... ok
+test_end_to_end (tests.test_courier.PlannerTests.test_end_to_end) ... ok
+test_invalid_input_rejected (tests.test_courier.PlannerTests.test_invalid_input_rejected) ... ok
+test_unreachable_parcel_is_not_packed (tests.test_courier.PlannerTests.test_unreachable_parcel_is_not_packed) ... ok
+test_zero_capacity_and_no_parcels (tests.test_courier.PlannerTests.test_zero_capacity_and_no_parcels) ... ok
+test_against_builtin (tests.test_courier.SortingTests.test_against_builtin) ... ok
+test_merge_sort_is_stable (tests.test_courier.SortingTests.test_merge_sort_is_stable) ... ok
+test_urgency_order (tests.test_courier.SortingTests.test_urgency_order) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.144s
+
+OK

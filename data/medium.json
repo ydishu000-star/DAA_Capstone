@@ -1,0 +1,966 @@
+{
+ "depot": "DEPOT",
+ "capacity": 100,
+ "nodes": [
+  "DEPOT",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26",
+  "C27",
+  "C28",
+  "C29",
+  "C30",
+  "C31",
+  "C32",
+  "C33",
+  "C34",
+  "C35",
+  "C36",
+  "C37",
+  "C38",
+  "C39",
+  "C40"
+ ],
+ "edges": [
+  [
+   "C1",
+   "DEPOT",
+   7.52
+  ],
+  [
+   "C2",
+   "DEPOT",
+   8.03
+  ],
+  [
+   "C3",
+   "DEPOT",
+   10.13
+  ],
+  [
+   "C4",
+   "C3",
+   1.8
+  ],
+  [
+   "C5",
+   "DEPOT",
+   6.35
+  ],
+  [
+   "C6",
+   "C2",
+   12.92
+  ],
+  [
+   "C7",
+   "C5",
+   3.22
+  ],
+  [
+   "C8",
+   "C6",
+   5.83
+  ],
+  [
+   "C9",
+   "C2",
+   1.3
+  ],
+  [
+   "C10",
+   "C1",
+   8.91
+  ],
+  [
+   "C11",
+   "C10",
+   7.27
+  ],
+  [
+   "C12",
+   "C5",
+   2.15
+  ],
+  [
+   "C13",
+   "C6",
+   2.76
+  ],
+  [
+   "C14",
+   "C3",
+   3.51
+  ],
+  [
+   "C15",
+   "C9",
+   1.6
+  ],
+  [
+   "C16",
+   "C1",
+   2.83
+  ],
+  [
+   "C17",
+   "C7",
+   1.84
+  ],
+  [
+   "C18",
+   "C15",
+   1.58
+  ],
+  [
+   "C19",
+   "C14",
+   3.08
+  ],
+  [
+   "C20",
+   "C2",
+   2.47
+  ],
+  [
+   "C21",
+   "C18",
+   6.89
+  ],
+  [
+   "C22",
+   "C14",
+   1.59
+  ],
+  [
+   "C23",
+   "C6",
+   2.85
+  ],
+  [
+   "C24",
+   "C15",
+   2.92
+  ],
+  [
+   "C25",
+   "C10",
+   1.58
+  ],
+  [
+   "C26",
+   "C6",
+   1.72
+  ],
+  [
+   "C27",
+   "C3",
+   2.32
+  ],
+  [
+   "C28",
+   "C3",
+   4.11
+  ],
+  [
+   "C29",
+   "C21",
+   3.59
+  ],
+  [
+   "C30",
+   "C11",
+   0.77
+  ],
+  [
+   "C31",
+   "C29",
+   1.82
+  ],
+  [
+   "C32",
+   "C9",
+   1.53
+  ],
+  [
+   "C33",
+   "C8",
+   5.54
+  ],
+  [
+   "C34",
+   "C26",
+   2.42
+  ],
+  [
+   "C35",
+   "C28",
+   1.08
+  ],
+  [
+   "C36",
+   "C8",
+   1.32
+  ],
+  [
+   "C37",
+   "C11",
+   1.01
+  ],
+  [
+   "C38",
+   "C34",
+   2.37
+  ],
+  [
+   "C39",
+   "C4",
+   0.77
+  ],
+  [
+   "C40",
+   "C12",
+   0.58
+  ],
+  [
+   "DEPOT",
+   "C40",
+   3.61
+  ],
+  [
+   "DEPOT",
+   "C12",
+   4.71
+  ],
+  [
+   "DEPOT",
+   "C20",
+   4.41
+  ],
+  [
+   "C1",
+   "C24",
+   5.14
+  ],
+  [
+   "C1",
+   "C37",
+   6.34
+  ],
+  [
+   "C2",
+   "C32",
+   2.31
+  ],
+  [
+   "C2",
+   "C15",
+   2.48
+  ],
+  [
+   "C3",
+   "C39",
+   1.29
+  ],
+  [
+   "C4",
+   "C27",
+   2.8
+  ],
+  [
+   "C5",
+   "C40",
+   2.33
+  ],
+  [
+   "C5",
+   "C17",
+   2.62
+  ],
+  [
+   "C7",
+   "C12",
+   2.6
+  ],
+  [
+   "C7",
+   "C40",
+   2.55
+  ],
+  [
+   "C8",
+   "C23",
+   3.42
+  ],
+  [
+   "C10",
+   "C37",
+   7.29
+  ],
+  [
+   "C11",
+   "C24",
+   2.95
+  ],
+  [
+   "C13",
+   "C26",
+   2.93
+  ],
+  [
+   "C13",
+   "C38",
+   4.01
+  ],
+  [
+   "C14",
+   "C27",
+   2.35
+  ],
+  [
+   "C15",
+   "C32",
+   2.33
+  ],
+  [
+   "C16",
+   "DEPOT",
+   6.52
+  ],
+  [
+   "C16",
+   "C20",
+   7.13
+  ],
+  [
+   "C17",
+   "C12",
+   3.03
+  ],
+  [
+   "C18",
+   "C32",
+   2.6
+  ],
+  [
+   "C18",
+   "C9",
+   2.43
+  ],
+  [
+   "C19",
+   "C22",
+   1.6
+  ],
+  [
+   "C19",
+   "C38",
+   2.64
+  ],
+  [
+   "C20",
+   "C9",
+   3.71
+  ],
+  [
+   "C21",
+   "C31",
+   3.89
+  ],
+  [
+   "C21",
+   "C33",
+   5.74
+  ],
+  [
+   "C22",
+   "C27",
+   2.78
+  ],
+  [
+   "C23",
+   "C26",
+   4.41
+  ],
+  [
+   "C24",
+   "C37",
+   2.33
+  ],
+  [
+   "C25",
+   "C11",
+   4.81
+  ],
+  [
+   "C25",
+   "C30",
+   5.61
+  ],
+  [
+   "C26",
+   "C38",
+   2.09
+  ],
+  [
+   "C28",
+   "C14",
+   4.18
+  ],
+  [
+   "C29",
+   "C18",
+   4.68
+  ],
+  [
+   "C30",
+   "C37",
+   1.66
+  ],
+  [
+   "C30",
+   "C24",
+   3.88
+  ],
+  [
+   "C31",
+   "C18",
+   3.95
+  ],
+  [
+   "C33",
+   "C36",
+   4.81
+  ],
+  [
+   "C34",
+   "C6",
+   3.91
+  ],
+  [
+   "C35",
+   "C14",
+   4.52
+  ],
+  [
+   "C35",
+   "C3",
+   4.89
+  ],
+  [
+   "C36",
+   "C23",
+   4.53
+  ],
+  [
+   "C39",
+   "C27",
+   3.17
+  ]
+ ],
+ "parcels": [
+  {
+   "pid": "P0001",
+   "destination": "C40",
+   "weight": 4,
+   "value": 201,
+   "priority": 1,
+   "deadline": 420
+  },
+  {
+   "pid": "P0002",
+   "destination": "C15",
+   "weight": 4,
+   "value": 222,
+   "priority": 2,
+   "deadline": 255
+  },
+  {
+   "pid": "P0003",
+   "destination": "C2",
+   "weight": 1,
+   "value": 161,
+   "priority": 2,
+   "deadline": 255
+  },
+  {
+   "pid": "P0004",
+   "destination": "C13",
+   "weight": 12,
+   "value": 244,
+   "priority": 2,
+   "deadline": 480
+  },
+  {
+   "pid": "P0005",
+   "destination": "C29",
+   "weight": 12,
+   "value": 179,
+   "priority": 2,
+   "deadline": 480
+  },
+  {
+   "pid": "P0006",
+   "destination": "C6",
+   "weight": 4,
+   "value": 116,
+   "priority": 2,
+   "deadline": 135
+  },
+  {
+   "pid": "P0007",
+   "destination": "C13",
+   "weight": 6,
+   "value": 142,
+   "priority": 2,
+   "deadline": 255
+  },
+  {
+   "pid": "P0008",
+   "destination": "C40",
+   "weight": 1,
+   "value": 162,
+   "priority": 3,
+   "deadline": 465
+  },
+  {
+   "pid": "P0009",
+   "destination": "C23",
+   "weight": 11,
+   "value": 61,
+   "priority": 3,
+   "deadline": 420
+  },
+  {
+   "pid": "P0010",
+   "destination": "C8",
+   "weight": 7,
+   "value": 91,
+   "priority": 3,
+   "deadline": 255
+  },
+  {
+   "pid": "P0011",
+   "destination": "C28",
+   "weight": 11,
+   "value": 225,
+   "priority": 1,
+   "deadline": 60
+  },
+  {
+   "pid": "P0012",
+   "destination": "C26",
+   "weight": 8,
+   "value": 142,
+   "priority": 3,
+   "deadline": 375
+  },
+  {
+   "pid": "P0013",
+   "destination": "C11",
+   "weight": 3,
+   "value": 172,
+   "priority": 1,
+   "deadline": 30
+  },
+  {
+   "pid": "P0014",
+   "destination": "C38",
+   "weight": 8,
+   "value": 177,
+   "priority": 1,
+   "deadline": 315
+  },
+  {
+   "pid": "P0015",
+   "destination": "C31",
+   "weight": 11,
+   "value": 129,
+   "priority": 3,
+   "deadline": 90
+  },
+  {
+   "pid": "P0016",
+   "destination": "C36",
+   "weight": 3,
+   "value": 45,
+   "priority": 3,
+   "deadline": 30
+  },
+  {
+   "pid": "P0017",
+   "destination": "C7",
+   "weight": 9,
+   "value": 75,
+   "priority": 3,
+   "deadline": 225
+  },
+  {
+   "pid": "P0018",
+   "destination": "C14",
+   "weight": 1,
+   "value": 204,
+   "priority": 1,
+   "deadline": 120
+  },
+  {
+   "pid": "P0019",
+   "destination": "C33",
+   "weight": 4,
+   "value": 240,
+   "priority": 2,
+   "deadline": 180
+  },
+  {
+   "pid": "P0020",
+   "destination": "C35",
+   "weight": 7,
+   "value": 123,
+   "priority": 2,
+   "deadline": 45
+  },
+  {
+   "pid": "P0021",
+   "destination": "C23",
+   "weight": 8,
+   "value": 189,
+   "priority": 3,
+   "deadline": 420
+  },
+  {
+   "pid": "P0022",
+   "destination": "C27",
+   "weight": 9,
+   "value": 73,
+   "priority": 3,
+   "deadline": 285
+  },
+  {
+   "pid": "P0023",
+   "destination": "C34",
+   "weight": 9,
+   "value": 144,
+   "priority": 1,
+   "deadline": 435
+  },
+  {
+   "pid": "P0024",
+   "destination": "C12",
+   "weight": 10,
+   "value": 91,
+   "priority": 2,
+   "deadline": 390
+  },
+  {
+   "pid": "P0025",
+   "destination": "C12",
+   "weight": 3,
+   "value": 261,
+   "priority": 1,
+   "deadline": 315
+  },
+  {
+   "pid": "P0026",
+   "destination": "C8",
+   "weight": 9,
+   "value": 55,
+   "priority": 3,
+   "deadline": 180
+  },
+  {
+   "pid": "P0027",
+   "destination": "C34",
+   "weight": 9,
+   "value": 182,
+   "priority": 3,
+   "deadline": 255
+  },
+  {
+   "pid": "P0028",
+   "destination": "C36",
+   "weight": 1,
+   "value": 203,
+   "priority": 1,
+   "deadline": 120
+  },
+  {
+   "pid": "P0029",
+   "destination": "C3",
+   "weight": 2,
+   "value": 219,
+   "priority": 2,
+   "deadline": 240
+  },
+  {
+   "pid": "P0030",
+   "destination": "C2",
+   "weight": 2,
+   "value": 153,
+   "priority": 3,
+   "deadline": 180
+  },
+  {
+   "pid": "P0031",
+   "destination": "C33",
+   "weight": 10,
+   "value": 171,
+   "priority": 3,
+   "deadline": 120
+  },
+  {
+   "pid": "P0032",
+   "destination": "C18",
+   "weight": 8,
+   "value": 170,
+   "priority": 3,
+   "deadline": 285
+  },
+  {
+   "pid": "P0033",
+   "destination": "C33",
+   "weight": 4,
+   "value": 223,
+   "priority": 2,
+   "deadline": 450
+  },
+  {
+   "pid": "P0034",
+   "destination": "C36",
+   "weight": 4,
+   "value": 204,
+   "priority": 2,
+   "deadline": 90
+  },
+  {
+   "pid": "P0035",
+   "destination": "C8",
+   "weight": 7,
+   "value": 203,
+   "priority": 2,
+   "deadline": 180
+  },
+  {
+   "pid": "P0036",
+   "destination": "C16",
+   "weight": 7,
+   "value": 158,
+   "priority": 1,
+   "deadline": 120
+  },
+  {
+   "pid": "P0037",
+   "destination": "C20",
+   "weight": 2,
+   "value": 79,
+   "priority": 3,
+   "deadline": 480
+  },
+  {
+   "pid": "P0038",
+   "destination": "C24",
+   "weight": 3,
+   "value": 104,
+   "priority": 3,
+   "deadline": 450
+  },
+  {
+   "pid": "P0039",
+   "destination": "C30",
+   "weight": 4,
+   "value": 164,
+   "priority": 1,
+   "deadline": 210
+  },
+  {
+   "pid": "P0040",
+   "destination": "C11",
+   "weight": 11,
+   "value": 147,
+   "priority": 2,
+   "deadline": 105
+  },
+  {
+   "pid": "P0041",
+   "destination": "C28",
+   "weight": 9,
+   "value": 143,
+   "priority": 3,
+   "deadline": 180
+  },
+  {
+   "pid": "P0042",
+   "destination": "C13",
+   "weight": 6,
+   "value": 171,
+   "priority": 2,
+   "deadline": 60
+  },
+  {
+   "pid": "P0043",
+   "destination": "C24",
+   "weight": 1,
+   "value": 126,
+   "priority": 3,
+   "deadline": 285
+  },
+  {
+   "pid": "P0044",
+   "destination": "C29",
+   "weight": 12,
+   "value": 94,
+   "priority": 2,
+   "deadline": 210
+  },
+  {
+   "pid": "P0045",
+   "destination": "C34",
+   "weight": 10,
+   "value": 165,
+   "priority": 2,
+   "deadline": 270
+  },
+  {
+   "pid": "P0046",
+   "destination": "C8",
+   "weight": 4,
+   "value": 166,
+   "priority": 1,
+   "deadline": 60
+  },
+  {
+   "pid": "P0047",
+   "destination": "C18",
+   "weight": 1,
+   "value": 136,
+   "priority": 2,
+   "deadline": 150
+  },
+  {
+   "pid": "P0048",
+   "destination": "C28",
+   "weight": 11,
+   "value": 206,
+   "priority": 1,
+   "deadline": 210
+  },
+  {
+   "pid": "P0049",
+   "destination": "C35",
+   "weight": 9,
+   "value": 286,
+   "priority": 1,
+   "deadline": 255
+  },
+  {
+   "pid": "P0050",
+   "destination": "C21",
+   "weight": 2,
+   "value": 111,
+   "priority": 3,
+   "deadline": 45
+  },
+  {
+   "pid": "P0051",
+   "destination": "C12",
+   "weight": 7,
+   "value": 58,
+   "priority": 3,
+   "deadline": 150
+  },
+  {
+   "pid": "P0052",
+   "destination": "C6",
+   "weight": 5,
+   "value": 161,
+   "priority": 1,
+   "deadline": 315
+  },
+  {
+   "pid": "P0053",
+   "destination": "C5",
+   "weight": 5,
+   "value": 171,
+   "priority": 1,
+   "deadline": 240
+  },
+  {
+   "pid": "P0054",
+   "destination": "C22",
+   "weight": 9,
+   "value": 246,
+   "priority": 1,
+   "deadline": 465
+  },
+  {
+   "pid": "P0055",
+   "destination": "C40",
+   "weight": 3,
+   "value": 101,
+   "priority": 2,
+   "deadline": 270
+  },
+  {
+   "pid": "P0056",
+   "destination": "C16",
+   "weight": 2,
+   "value": 81,
+   "priority": 3,
+   "deadline": 150
+  },
+  {
+   "pid": "P0057",
+   "destination": "C12",
+   "weight": 4,
+   "value": 219,
+   "priority": 1,
+   "deadline": 330
+  },
+  {
+   "pid": "P0058",
+   "destination": "C34",
+   "weight": 4,
+   "value": 164,
+   "priority": 2,
+   "deadline": 240
+  },
+  {
+   "pid": "P0059",
+   "destination": "C12",
+   "weight": 5,
+   "value": 128,
+   "priority": 3,
+   "deadline": 405
+  },
+  {
+   "pid": "P0060",
+   "destination": "C17",
+   "weight": 1,
+   "value": 143,
+   "priority": 1,
+   "deadline": 30
+  }
+ ]
+}
